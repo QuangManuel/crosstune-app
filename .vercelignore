@@ -1,0 +1,15 @@
+node_modules/
+dist/
+dist-setup/
+dist-setup*/
+release/
+download/
+electron/
+server/data/
+.env
+.env.local
+*.exe
+*.blockmap
+*.log
+
+promo-facebook/

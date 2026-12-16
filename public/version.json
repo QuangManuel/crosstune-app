@@ -1,0 +1,14 @@
+{
+  "version": "1.0.2",
+  "releaseDate": "2026-12-15",
+  "title": "CrossTune v1.0.2 — Apple Music Hi-Res, Phòng Nghe Chung Queue & Phát nhạc tức thì",
+  "notes": [
+    "Tích hợp Apple Music · Hi-Res Audio (tìm kiếm 4 nền tảng, nhập link Apple Music & bảng xếp hạng sống)",
+    "Trang chủ cá nhân hóa 100% theo gu nghe từng tài khoản + cập nhật Album mới phát hành hằng ngày từ Spotify & Apple Music",
+    "Phòng Nghe Chung nâng cấp Hàng đợi chung (tự do thêm bài / Host duyệt), nút Skip & Vote Skip, ưu tiên Phát luôn hoặc Phát kế tiếp",
+    "Tích hợp sẵn bộ giải mã độc lập, nạp trước 256KB vào RAM (< 10ms) & sửa triệt để lỗi kẹt nhạc trên mọi máy Windows/iOS"
+  ],
+  "downloadUrl": "https://github.com/QuangManuel/crosstune-app/releases/download/v1.0.2/CrossTune-Setup-1.0.2.exe",
+  "donateUrl": "https://buymeacoffee.com/quangmanuel",
+  "forceUpdate": false
+}

@@ -1,0 +1,89 @@
+{
+  "name": "crosstune",
+  "private": true,
+  "version": "1.0.2",
+  "author": "CrossTune Developer",
+  "description": "CrossTune - Unified Multi-Platform Music Player (Spotify, YouTube, SoundCloud)",
+  "main": "electron/main.js",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k \"npm:dev:server\" \"npm:dev:client\"",
+    "dev:server": "node --use-system-ca server/index.js",
+    "dev:client": "vite --port 5173",
+    "build": "vite build",
+    "cap:sync": "vite build && cap sync android",
+    "desktop": "vite build && electron .",
+    "start": "electron .",
+    "build:setup": "vite build && electron-builder --win nsis"
+  },
+  "build": {
+    "appId": "com.crosstune.desktop",
+    "productName": "CrossTune",
+    "copyright": "Copyright © 2026 CrossTune Developer",
+    "directories": {
+      "output": "dist-setup"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "!electron/bin/**/*",
+      "server/**/*",
+      "public/**/*",
+      "package.json",
+      "!server/data/**/*",
+      "!download/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": "electron/bin",
+        "to": "bin",
+        "filter": [
+          "**/*"
+        ]
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "electron/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "CrossTune",
+      "artifactName": "CrossTune-Setup-${version}.exe"
+    }
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/core": "^9.2.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "hls.js": "^1.5.18",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.0",
+    "@electron/packager": "^20.3.1",
+    "@tailwindcss/vite": "^4.0.9",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0",
+    "tailwindcss": "^4.0.9",
+    "vite": "^6.2.0"
+  }
+}

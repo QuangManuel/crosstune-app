@@ -1,0 +1,27 @@
+{
+  "appId": "com.crosstune.app",
+  "appName": "CrossTune",
+  "webDir": "dist",
+  "server": {
+    "url": "https://crosstune.vercel.app",
+    "cleartext": false,
+    "allowNavigation": [
+      "crosstune.vercel.app",
+      "*.crosstune.vercel.app",
+      "accounts.google.com",
+      "*.google.com",
+      "*.googleapis.com",
+      "*.googleusercontent.com",
+      "*.youtube.com",
+      "*.ytimg.com",
+      "*.scdn.co",
+      "*.sndcdn.com"
+    ]
+  },
+  "android": {
+    "backgroundColor": "#111113",
+    "allowMixedContent": true,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}
